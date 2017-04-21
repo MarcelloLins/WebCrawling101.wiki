@@ -9,4 +9,4 @@ Our humble goal with this web-book is to help you understand the fundamentals of
 Thanks for sticking with us, and we hope to make this journey as fun as possible to you and us both.
 No open-data manifesto should finish without mentioning Aaron Swartz's inspiring [Guerilla Open Access Manifesto](https://en.wikisource.org/wiki/Guerilla_Open_Access_Manifesto). Even though his scope of sharing was different, since he was dealing with private (where as we are talking about public data) data being shared with others, we can still apply and pay homage so his ideals, words and thoughts. Quoting his closing words: 
 
-"With enough of us, around the world, we'll not just send a strong message opposing the privatization of knowledge — we'll make it a thing of the past. Will you join us?"
+_"With enough of us, around the world, we'll not just send a strong message opposing the privatization of knowledge — we'll make it a thing of the past. Will you join us?"_
